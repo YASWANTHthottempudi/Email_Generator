@@ -2,7 +2,7 @@
 
 A GenAI-powered cold email generator that creates personalized outreach emails by analyzing job postings and matching them with portfolio data using vector embeddings and LLM capabilities.
 
-## 🚀 Features
+## Features
 
 - **Web Scraping**: Extract job information from career page URLs
 - **Vector Database**: Store and query portfolio data using ChromaDB with semantic search
@@ -10,7 +10,7 @@ A GenAI-powered cold email generator that creates personalized outreach emails b
 - **AI-Powered**: Groq LLM integration for intelligent email generation
 - **Interactive UI**: Streamlit web interface for easy access
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Python 3.9+
 - Virtual environment
